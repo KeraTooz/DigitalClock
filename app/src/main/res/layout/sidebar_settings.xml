@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/settingsSidebar"
+    android:layout_width="300dp"
+    android:layout_height="match_parent"
+    android:background="#171717"
+    android:elevation="16dp"
+    android:fillViewport="true"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pengaturan"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/buttonCloseSidebar"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:gravity="center"
+                android:text="✕"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:contentDescription="Tutup pengaturan" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Warna jam"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/timeColorOptions"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button style="@style/ColorSwatch" android:backgroundTint="#F44336" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFEB3B" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#4CDC6E" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#42A5F5" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFFFFF" android:text=" " />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Warna tanggal"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/dateColorOptions"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button style="@style/ColorSwatch" android:backgroundTint="#F44336" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFEB3B" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#4CDC6E" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#42A5F5" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFFFFF" android:text=" " />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Warna baterai"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/batteryColorOptions"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <Button style="@style/ColorSwatch" android:backgroundTint="#F44336" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFEB3B" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#4CDC6E" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#42A5F5" android:text=" " />
+            <Button style="@style/ColorSwatch" android:backgroundTint="#FFFFFF" android:text=" " />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="22dp"
+            android:background="#444444" />
+
+        <Switch
+            android:id="@+id/switchKeepScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Layar tetap menyala"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:buttonTint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Aktifkan agar layar tidak mati selama aplikasi terbuka."
+            android:textColor="#AAAAAA"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
